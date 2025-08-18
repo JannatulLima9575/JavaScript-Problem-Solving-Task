@@ -1,7 +1,9 @@
-// Problem 2: Count Vowels in a String
 function countVowels(str) {
-  let vowels = "aeiouAEIOU";
+  let vowels = "aeiou";
   let count = 0;
+
+  str = str.toLowerCase();
+
   for (let char of str) {
     if (vowels.includes(char)) {
       count++;
@@ -9,4 +11,4 @@ function countVowels(str) {
   }
   return count;
 }
-console.log(countVowels("programming")); // Output: 3
+console.log(countVowels("PrOgramming"));
